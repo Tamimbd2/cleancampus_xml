@@ -1,0 +1,60 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#FFF3E0">
+
+    <!-- Welcome Card -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/rounded_card"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_broom"
+            android:contentDescription="Icon"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome to CleanCampus"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Report issues and help maintain a clean, healthy campus environment"
+            android:layout_gravity="center"
+            android:layout_marginTop="8dp"
+            android:textAlignment="center"/>
+    </LinearLayout>
+
+    <!-- Buttons -->
+    <Button
+        android:id="@+id/btnReportIssue"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Report Issue"
+        android:backgroundTint="#F57C00"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="24dp"/>
+
+    <Button
+        android:id="@+id/btnViewReports"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="View Reports"
+        android:background="@drawable/rounded_button_outline"
+        android:textColor="#F57C00"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>

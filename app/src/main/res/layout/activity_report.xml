@@ -1,0 +1,73 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF3E0"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="সমস্যা রিপোর্ট করুন"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Image Upload -->
+        <Button
+            android:id="@+id/btnCamera"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="ক্যামেরা"
+            android:backgroundTint="#F57C00"
+            android:textColor="#FFFFFF"
+            android:drawableLeft="@drawable/ic_camera"/>
+
+        <Button
+            android:id="@+id/btnGallery"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="গ্যালারি"
+            android:background="@drawable/rounded_button_outline"
+            android:textColor="#F57C00"
+            android:drawableLeft="@drawable/ic_gallery"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Problem Title -->
+        <EditText
+            android:id="@+id/etProblemTitle"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="সমস্যার শিরোনাম"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/rounded_edittext"
+            android:padding="12dp"/>
+
+        <!-- Problem Description -->
+        <EditText
+            android:id="@+id/etProblemDescription"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="সমস্যার কথা বিস্তারিতভাবে এখানে লিখুন"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/rounded_edittext"
+            android:padding="12dp"
+            android:gravity="top"
+            android:inputType="textMultiLine"/>
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/btnSubmitReport"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="রিপোর্ট জমা দিন"
+            android:backgroundTint="#F57C00"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="24dp"/>
+    </LinearLayout>
+
+</ScrollView>

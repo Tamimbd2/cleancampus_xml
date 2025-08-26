@@ -1,0 +1,48 @@
+<CleanCampusApp>
+    <ReportSubmission>
+        <Message>আপনার রিপোর্ট জমা দেওয়ার জন্য ধন্যবাদ!</Message>
+        <SubMessage>আমরা আপনার রিপোর্টটি ম্যাচই করছি এবং দ্রুত ব্যবস্থা নেব।</SubMessage>
+        <ExpectedTime>২৪-৪৮ ঘণ্টার মধ্যে</ExpectedTime>
+        <Buttons>
+            <Button type="primary">ড্যাশবোর্ডে ফিরে যান</Button>
+            <Button type="secondary">আরেকটি রিপোর্ট করুন</Button>
+        </Buttons>
+    </ReportSubmission>
+
+    <ViewReports>
+        <Summary total="8" resolved="5" processing="3"/>
+        <Report>
+            <Title>Broken Water Fountain</Title>
+            <Location>Library Building - Floor 2</Location>
+            <Status>Resolved</Status>
+            <Date>Dec 15, 2024</Date>
+        </Report>
+        <Report>
+            <Title>Overflowing Trash Bin</Title>
+            <Location>Main Cafeteria - East Side</Location>
+            <Status>Processing</Status>
+            <Date>Dec 14, 2024</Date>
+        </Report>
+        <Report>
+            <Title>Dirty Restroom</Title>
+            <Location>Science Building - Floor 1</Location>
+            <Status>Resolved</Status>
+            <Date>Dec 13, 2024</Date>
+        </Report>
+        <Report>
+            <Title>Spilled Liquid in Hallway</Title>
+            <Location>Admin Building - Ground Floor</Location>
+            <Status>Processing</Status>
+            <Date>Dec 12, 2024</Date>
+        </Report>
+        <Report>
+            <Title>Graffiti on Wall</Title>
+            <Status>Resolved</Status>
+        </Report>
+    </ViewReports>
+
+    <Brand>
+        <AppName>CleanCampus</AppName>
+        <PrimaryColor>#f07810</PrimaryColor>
+    </Brand>
+</CleanCampusApp>
